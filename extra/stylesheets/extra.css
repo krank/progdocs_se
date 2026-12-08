@@ -1,0 +1,28 @@
+.md-sidebar--primary .md-nav__link,
+.md-sidebar--primary .md-nav__item {
+  font-size: .6rem;
+  line-height: normal;
+}
+
+.md-sidebar--primary a.md-nav__link {
+  padding-top: .3rem;
+  padding-bottom: .3rem;
+}
+
+.md-sidebar--primary .md-nav__icon {
+  width: .72rem;
+  height: .72rem;
+}
+
+div.grid.cards {
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,11rem),1fr));
+}
+
+div.grid.cards li p:first-child:has(img) {
+  display:block;
+  width: 100%;
+  aspect-ratio: 1/1;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+}
